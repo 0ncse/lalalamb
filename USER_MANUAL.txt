@@ -1,0 +1,259 @@
+================================================================================
+                        STORYCARDS STUDIO - AUTHOR'S BIBLE
+    No-Code ChoiceScript & Choice of Games / Hosted Games Publishing Studio
+                         Windows 10 Offline Edition
+================================================================================
+
+TABLE OF CONTENTS
+-----------------
+1.  Welcome & Publisher Protection (Strict Vanilla ChoiceScript + No-AI Policy)
+2.  Windows 10 Setup, Building the .exe & Updating Safely
+3.  Starting Your First Novel in 5 Minutes
+4.  Workspace Tour (Every Button, Card & Shortcut)
+5.  Cast & Kit: Main Character, Pronouns, NPCs, Inventory & Pictures
+6.  Stats, Opposed Personality Pairs & Fairmath (%+ / %-) Explained Simply
+7.  Chapters, Book Outline & Reusable Mini-Scenes
+8.  Full-Screen Story Editor (Word Swaps, Page Pauses & Input Boxes)
+9.  Publisher Check, Play Preview & 500-Run Auto-Tester
+10. Passing Choice of Games & Hosted Games Official Review
+11. Exporting Ready-to-Publish Files & Pictures
+12. Saving, Auto-Backups, Save Points & Restoring Projects
+13. Tips for Huge Books on 8 GB RAM Windows 10 PCs (Ryzen 5 3400G / Vega 11)
+14. Troubleshooting ("If Something Goes Wrong, Read This")
+
+
+--------------------------------------------------------------------------------
+1. WELCOME & PUBLISHER PROTECTION (STRICT NO-AI + VANILLA CHOICESCRIPT)
+--------------------------------------------------------------------------------
+StoryCards Studio is an offline desktop visual novel studio built specifically
+for ChoiceScript (Choice of Games and Hosted Games). Write prose visually on
+cards, connect choices with wires, create your hero, NPCs, stats, and items
+without writing code, and export pure ChoiceScript (.txt) files.
+
+PUBLISHER PROTECTION BUILT IN:
+- Strict No-AI Policy: Choice of Games and Hosted Games strictly prohibit
+  AI-generated prose, AI-rewritten text, and AI-generated artwork. StoryCards
+  Studio contains ZERO AI writing or AI image generators to protect your book
+  from publisher rejection.
+- 100% Pure Vanilla ChoiceScript: Every exported file uses clean UTF-8 text,
+  strict 2-space indentation (never mixed tabs/spaces), proper *ifid support,
+  *create variables at the top of startup.txt, valid labels, balanced *if/*else
+  checks, and zero fall-through bugs.
+
+
+--------------------------------------------------------------------------------
+2. WINDOWS 10 SETUP, BUILDING THE .EXE & UPDATING SAFELY
+--------------------------------------------------------------------------------
+REQUIREMENTS (TO BUILD FROM SOURCE):
+- Windows 10 (64-bit)
+- Node.js LTS (v18 or newer; v20 or v22 recommended) from https://nodejs.org/
+
+HOW TO BUILD YOUR WINDOWS INSTALLER & PORTABLE .EXE:
+1. Extract the full StoryCards Studio project folder anywhere on your PC
+   (spaces in folder paths like "C:\Users\Your Name\StoryCards Studio\" work).
+2. Double-click "build-windows.bat".
+3. Wait for steps [1/3] through [3/3] to finish.
+4. Your built Windows apps appear in the "dist\" folder:
+   - Installer: dist\StoryCards Studio Setup 1.0.0.exe
+   - Portable (no install needed): dist\StoryCards Studio 1.0.0.exe
+
+HOW TO UPDATE LATER WITHOUT LOSING STORIES:
+- Your novels are saved inside Windows AppData (NOT inside the app folder or
+  the .exe), so updating NEVER deletes your writing.
+- Before updating, open "Backups" -> click "Save Backup to PC" as an extra
+  safety copy.
+
+
+--------------------------------------------------------------------------------
+3. STARTING YOUR FIRST NOVEL IN 5 MINUTES
+--------------------------------------------------------------------------------
+1. Click "Stats" in the top bar and set your Book Title, Author Name, and confirm
+   your Unique Book ID (*ifid).
+   * Hosted Games Tip: Keep your title at 30 characters or fewer and do NOT use
+     the word "Choice" in a Hosted Games title.
+2. Click "Cast & Kit" -> "Main Character" -> "Create Character Intro Cards" to
+   drop 3 connected cards onto your canvas for player Name & Pronouns.
+3. Click "+ Story" to add blue Story & Choice cards, write paragraphs separated
+   by blank lines, and drag wires from each choice dot onto the next card.
+4. Connect finished branches to a red Ending card ("End the Book" or
+   "Continue to Next Main Chapter").
+5. Click "Test Story" anytime to read your story live!
+
+
+--------------------------------------------------------------------------------
+4. WORKSPACE TOUR (EVERY BUTTON, CARD & SHORTCUT)
+--------------------------------------------------------------------------------
+TOP BAR:
+- Chapter Dropdown   : Switch between "startup", chapters, and [Mini] scenes.
+- + Chapter          : Start a brand-new chapter.
+- Outline            : Reorder chapters, rename files, or toggle Mini-Scenes.
+- + Story            : Add a blue Story & Choice card (prose + choices).
+- + Rule             : Add an amber Rule / Check card (automatic stat/item test).
+- + Ending           : Add a rose Ending / Next card.
+- Cast & Kit         : Hero Creator, NPCs, Inventory, Pictures, Achievements,
+                       and Reusable Mini-Scenes.
+- Stats              : Book Title, Author, Book ID, Personality Bars, and
+                       Live Stats Screen Preview.
+- Publisher Check    : Plain-English scanner for errors and publisher rules.
+- Find               : Search words across every chapter in your book.
+- Backups            : Save Points, auto-backup folder, and disk backups.
+- Settings           : Dark mode, compact cards, grid snap, and writing helpers.
+- Handbook           : Opens the searchable in-app Author's Bible anytime.
+- Test Story         : Interactive Play Preview + 500-Run Auto-Tester.
+- Export             : Download UTF-8 .txt files ZIP, Pictures ZIP, or sync to
+                       your ChoiceScript scenes/ folder.
+
+CANVAS CONTROLS & SHORTCUTS:
+- Move a card        : Drag its colored top bar.
+- Connect / unplug   : Drag from a circle dot onto another card. Click a filled
+                       dot once to unplug it.
+- Pan the canvas     : Hold SPACE + Left-Click Drag, OR Middle-Mouse Drag.
+- Ctrl + S           : Save immediately (auto-saves every 0.65 seconds).
+- Ctrl + Z / Ctrl + Y: Undo or Redo up to 25 steps per chapter.
+- Drag & Drop Backup : Drop any backup file onto the window to restore.
+
+
+--------------------------------------------------------------------------------
+5. CAST & KIT: MAIN CHARACTER, PRONOUNS, NPCS, INVENTORY & PICTURES
+--------------------------------------------------------------------------------
+MAIN CHARACTER:
+- Manage Hero fields (Name, Surname, Appearance, Origin, etc.) and custom
+  details (*input_text for words, *input_number for bounded numbers).
+- Built-in pronoun variables include ${pc_they}, ${pc_them}, ${pc_their},
+  ${pc_theirs}, and plural verb helper pc_plural (1 = they, 2 = she/he) so you
+  can write @{pc_plural are|is} via the Word Swap button!
+
+NPCS & RELATIONSHIPS:
+- Create NPC profiles (name, role, bio, optional portrait, pronouns, starting
+  friendship/trust score 0–100%).
+- On any choice row on a Story card, click "+ NPC" to raise or lower that NPC's
+  score gently. Relationships appear cleanly on the player's Stats screen.
+
+INVENTORY & ITEMS:
+- Create items (e.g., Brass Cellar Key, Healing Potion) with descriptions.
+- Items stay hidden at 0 and appear under [b]Inventory[/b] when the player owns
+  1 or more. Use "+ Item" on any choice to give or take items, and use
+  "Only show if..." (>= 1) to gate choices behind owning an item!
+
+PICTURES (*image):
+- Drag & drop PNG, JPG, or WebP illustrations (chapter banners, portraits, etc.).
+- Add Screen-Reader Alt Text for accessibility.
+- REMINDER: Upload ONLY human-made artwork you own or have license to use. Never
+  use AI-generated images.
+
+ACHIEVEMENTS & MINI-SCENES:
+- Achievements: Stay within Choice of Games' 1,000 total points cap.
+- Mini-Scenes: Reusable scenes (e.g. shops, campfires) called with
+  *gosub_scene and finished with a *return Ending card.
+
+
+--------------------------------------------------------------------------------
+6. STATS, OPPOSED PERSONALITY PAIRS & FAIRMATH (%+ / %-) EXPLAINED SIMPLY
+--------------------------------------------------------------------------------
+In "Stats":
+- Percentage Bars (0–100%) and Two-Sided Personality Pairs (e.g. Honest vs.
+  Deceptive) always stay between 0 and 100.
+- Plain-English Fairmath (%+ Boost gently / %- Dip gently):
+  Instead of adding a raw +10 that can accidentally push stats above 100 or below
+  0, gentle shifts move scores proportionally toward 100 or 0 so stats stay
+  naturally balanced between 1% and 99%.
+- Switch to the "Live Stats Screen Preview" tab inside "Stats" anytime to see
+  how your player's Stats page renders.
+
+
+--------------------------------------------------------------------------------
+7. CHAPTERS, BOOK OUTLINE & REUSABLE MINI-SCENES
+--------------------------------------------------------------------------------
+- Order inside "Outline" controls *scene_list in startup.txt.
+- Chapters marked "Main Chapter" are played sequentially when an Ending card
+  picks "Continue to Next Main Chapter" (*finish).
+- Chapters marked "Mini-Scene" are excluded from automatic chapter progression
+  and can be called cleanly from any Story card.
+
+
+--------------------------------------------------------------------------------
+8. FULL-SCREEN STORY EDITOR
+--------------------------------------------------------------------------------
+Click the Expand icon on any blue Story card for distraction-free writing:
+- Separate paragraphs with one blank line.
+- Italic / Bold buttons insert [i]...[/i] and [b]...[/b].
+- Quick Merge vs Separate Branches: On Story cards, switch Choices style to
+  "Quick Merge" (*fake_choice) when you want several choices to rejoin the same
+  next card automatically without wiring duplicates.
+- Word Swap (@{...}): Visual builder that swaps two words automatically based
+  on pronouns or stats (e.g. @{pc_plural are|is}).
+- Page Pause (*page_break) & New Line (*line_break).
+- Ask Player: Visual builder for *input_text and *input_number min max.
+
+
+--------------------------------------------------------------------------------
+9. PUBLISHER CHECK, PLAY PREVIEW & 500-RUN AUTO-TESTER
+--------------------------------------------------------------------------------
+- Publisher Check scans EVERY chapter for missing wires, blank choices,
+  missing book IDs (*ifid), Hosted Games title length/word rules, achievement
+  point limits, alt-text gaps, and unreachable mini-scenes.
+- Test Story -> "500-Run Auto-Tester" runs 500 randomized playthroughs from
+  startup to verify zero infinite loops and balanced stat min/max ranges.
+
+
+--------------------------------------------------------------------------------
+10. PASSING CHOICE OF GAMES & HOSTED GAMES OFFICIAL REVIEW
+--------------------------------------------------------------------------------
+1. Human-written prose & human-made artwork only (strict No-AI policy).
+2. Clean ChoiceScript passing Quicktest & Randomtest with zero fall-throughs.
+3. Minimum 30,000+ words for Hosted Games (aim for 150,000+ total words for
+   Steam release eligibility).
+4. Title at 30 characters or fewer without the word "Choice" (Hosted Games).
+5. Run public or private beta testing on the Choice of Games forums before
+   submitting your final files.
+
+
+--------------------------------------------------------------------------------
+11. EXPORTING READY-TO-PUBLISH FILES & PICTURES
+--------------------------------------------------------------------------------
+Click "Export" once your book passes safety checks:
+- Download Story Files (.zip): Saves startup.txt, chapter .txt files, and
+  choicescript_stats.txt encoded in UTF-8 with clean 2-space indentation.
+- Download Pictures (.zip): Bundles all uploaded illustrations cleanly.
+- Placement in ChoiceScript:
+  * Put .txt files into:  mygame/scenes/
+  * Put picture files into: mygame/
+
+
+--------------------------------------------------------------------------------
+12. SAVING, AUTO-BACKUPS, SAVE POINTS & RESTORING PROJECTS
+--------------------------------------------------------------------------------
+- Auto-Save: Saves locally every 0.65 seconds + on Ctrl+S + on window close.
+- Manual Save Points & AppData Auto-Backups: Written under
+  %APPDATA%\storycards-studio\auto-backups\latest-backup.jsonl.
+- Streaming Backups: Handle multi-million-word novels smoothly without spiking RAM.
+
+
+--------------------------------------------------------------------------------
+13. TIPS FOR HUGE BOOKS ON 8 GB RAM WINDOWS 10 PCS
+--------------------------------------------------------------------------------
+StoryCards Studio is specifically optimized for Windows 10 (64-bit) with
+AMD Ryzen 5 3400G, Integrated Radeon RX Vega 11 graphics, and 8 GB system RAM:
+- Viewport card virtualization keeps only nearby cards mounted in memory.
+- Chromium renderer limits, reduced-motion respect, zero backdrop-blur GPU
+  overdraw, and automatic object URL memory cleanup keep RAM usage low.
+- Turn ON "Compact Card View" in Settings when dragging around huge chapters.
+
+
+--------------------------------------------------------------------------------
+14. TROUBLESHOOTING
+--------------------------------------------------------------------------------
+Q: I clicked Delete on a Stat / NPC / Item and it refused to delete.
+A: A card in one of your chapters still references it. Update that card first.
+
+Q: The 500-Run Auto-Tester found a stuck loop!
+A: A choice loops back to an earlier Story card without an exit. Set one
+   repeating choice to "Hide after picking" or wire an option toward an Ending.
+
+Q: Extra choice dropdowns disappeared!
+A: Open "Settings" -> turn OFF "Compact Card View" and turn ON "Choice
+   Visibility & One-Time Rules".
+
+================================================================================
+                        END OF STORYCARDS STUDIO MANUAL
+================================================================================

@@ -1,0 +1,8 @@
+{
+  "name": "StoryCards Studio",
+  "description": "Minimalist node-based visual scripting studio for ChoiceScript and Choice of Games, engineered for massive multi-million-word interactive novels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
